@@ -117,6 +117,6 @@ public class AudioBook extends AbstractBook {
     // toString method to print audiobook details. Uses the AbstractBook toString to print the general book fields then adds the Audiobook specific field durantionInMinutes
     @Override
     public String toString() {
-        return super.toString() + String.format("Duration: %d mins%n", durationInMinutes);
+        return super.toString() + String.format("%nDuration: %d mins%n", durationInMinutes);
     }
 }

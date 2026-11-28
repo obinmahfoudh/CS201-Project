@@ -169,7 +169,8 @@ public class Main {
         System.out.println("1. Sort by Title (A-Z)");
         System.out.println("2. Sort by Author (A-Z)");
         System.out.println("3. Sort by Computed Cost (Low to High)");
-        int userOption = getValidChoice("Choose sort option: \n",1,3);
+        System.out.println("4. Sort by Computed Cost (High to Low)");
+        int userOption = getValidChoice("Choose sort option: \n",1,4);
 
         // ArrayList that will have sorted list
         List<AbstractBook> sortedList;
@@ -181,7 +182,10 @@ public class Main {
                 sortedList = AbstractBook.getSortedByAuthor();
                 break;
             case 3:
-                sortedList = AbstractBook.getSortedByCost();
+                sortedList = AbstractBook.getSortedByCost(true);
+                break;
+            case 4:
+                sortedList = AbstractBook.getSortedByCost(false);
                 break;
             default:
                 sortedList = new ArrayList<>();

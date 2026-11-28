@@ -219,10 +219,14 @@ public abstract class AbstractBook implements BookInterface {
         sorted.sort(Comparator.comparing(AbstractBook::getAuthor, String.CASE_INSENSITIVE_ORDER));
         return sorted;
     }
-    // Sorts by cost
-    public static List<AbstractBook> getSortedByCost() {
+    // Sorts by cost increasing oro decreasing depending on user choice
+    public static List<AbstractBook> getSortedByCost(boolean increasing) {
+
         List<AbstractBook> sorted = new ArrayList<>(allBooks);
-        sorted.sort(Comparator.comparingDouble(AbstractBook::getCurrentCost));
+        if (increasing)
+            sorted.sort(Comparator.comparingDouble(AbstractBook::getCurrentCost));
+        else
+            sorted.sort(Comparator.comparingDouble(AbstractBook::getCurrentCost).reversed());
         return sorted;
     }
 
@@ -293,7 +297,7 @@ public abstract class AbstractBook implements BookInterface {
 
     @Override
     public String toString() {
-        return String.format("%n[%s] Title: \"%s\"%nAuthor: %s%nGenre: %s%nComputed Cost: $%.2f%n",
+        return String.format("%n[%s] Title: \"%s\"%nAuthor: %s%nGenre: %s%nComputed Cost: $%.2f",
                 bookType, title, author, genre, getCost());
     }
 }

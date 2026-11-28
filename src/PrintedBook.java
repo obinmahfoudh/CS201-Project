@@ -122,6 +122,6 @@ public class PrintedBook extends AbstractBook {
     @Override
     // toString method to print printed book details. Uses the AbstractBook toString to print the general book fields then adds the PrintedBook specific field numberOfPages
     public String toString() {
-        return super.toString() + String.format("Pages: %d%n", numberOfPages);
+        return super.toString() + String.format("%nPages: %d%n", numberOfPages);
     }
     }
