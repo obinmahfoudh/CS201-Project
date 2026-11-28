@@ -17,6 +17,10 @@ It uses and stores two types of books: Printed books and Audiobooks. It allows u
 ## How to run program
 To run the program download the whole directory and load it into an intelliJ project. Then click run with the main.java file open
 
+## Video Link
+
+https://drive.google.com/drive/folders/1HXQVPsxBZMTptM7zEVkJylp9hlNpnnWD?usp=sharing
+
 ## Design Explanations
 
 I started with the book interface defining the base methods required. I purposely tried to keep it as minimal as possible since it just defines a set of functions needed for the other classes. I tried keeping the static book collections here but then when I tried looping through the books to get the genres or costs I had to add getters to the interface as well. Since I already had most of the logic in AbstractBook it made more sense to keep the data there as well. It also felt weird to keep data in the interface. 

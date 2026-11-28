@@ -7,8 +7,8 @@ import java.util.LinkedList;
  */
 public class AudioBook extends AbstractBook {
     // List to store last three AudioBooks
-    static LinkedList<AudioBook> lastThreeAudio = new LinkedList<>();
-    static int audioCount= 0;
+    public static LinkedList<AudioBook> lastThreeAudio = new LinkedList<>();
+    public static int audioCount= 0;
 
     /**
      * Encapsulation:

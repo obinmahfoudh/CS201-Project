@@ -10,9 +10,12 @@ public abstract class AbstractBook implements BookInterface {
 
     // Shared static collection for application
     // Make it static so it stays the same throughout application
-    static List<AbstractBook> allBooks = new ArrayList<>();
-    static LinkedList<AbstractBook> lastSixBooks = new LinkedList<>();
-    static List<String> genres = new ArrayList<>();
+    // OOP Polymorphism. Stores both PrintedBook and AudioBook objects in an arraylist of AbstractBooks
+    // This works because the PrintedBook and AudioBook are subclasses or AbstractBook and so can be an instance of both classes
+    public static List<AbstractBook> allBooks = new ArrayList<>();
+    public static LinkedList<AbstractBook> lastSixBooks = new LinkedList<>();
+
+    public static List<String> genres = new ArrayList<>();
 
     /**
      * OOP Concept: Encapsulation:

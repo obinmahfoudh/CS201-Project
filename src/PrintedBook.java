@@ -7,8 +7,8 @@ import java.util.LinkedList;
  */
 public class PrintedBook extends AbstractBook {
     // List to store last three PrintedBooks
-    static LinkedList<PrintedBook> lastThreePrinted = new LinkedList<>();
-    static int printedCount= 0;
+    public static LinkedList<PrintedBook> lastThreePrinted = new LinkedList<>();
+    public static int printedCount= 0;
 
     /**
      * Encapsulation:
@@ -54,6 +54,7 @@ public class PrintedBook extends AbstractBook {
         if (lastThreePrinted.size() > 3) {
             lastThreePrinted.removeFirst();
         }
+        printedCount += 1;
     }
 
     // Getters and setters for PrintedBook specific fields

@@ -26,8 +26,8 @@ public class Main {
                 case "4" -> handleSearchBooks();
                 case "5" -> handleSortBooks();
                 case "6" -> handleDisplayStatistics();
-                case "7" -> handleDisplayPrintedMenu();
-                case "8" -> handleDisplayAudioMenu();
+                case "7" -> handleDisplayPrintedStatistics();
+                case "8" -> handleDisplayAudioStatistics();
                 case "9" -> handleSaveToFile();
                 case "10" -> handleLoadFromFile();
                 case "11" -> {
@@ -222,7 +222,7 @@ public class Main {
         AudioBook.displayLastThreeAudioBooks();
     }
 
-    private static void handleDisplayPrintedMenu(){
+    private static void handleDisplayPrintedStatistics(){
         List<AbstractBook> books = AbstractBook.getAllBooks();
         if (books.isEmpty()) {
             System.out.println("\nNo books stored yet. Statistics are unavailable.");
@@ -238,7 +238,7 @@ public class Main {
         PrintedBook.displayLastThreePrintedBooks();
     }
 
-    private static void handleDisplayAudioMenu(){
+    private static void handleDisplayAudioStatistics(){
         List<AbstractBook> books = AbstractBook.getAllBooks();
         if (books.isEmpty()) {
             System.out.println("\nNo books stored yet. Statistics are unavailable.");
